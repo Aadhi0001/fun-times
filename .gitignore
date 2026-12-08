@@ -1,0 +1,15 @@
+# Compiled C/C++ binaries
+a.out
+*.out
+*.exe
+*.o
+*.obj
+
+# macOS debug symbol bundles
+*.dSYM/
+
+# macOS system clutter
+.DS_Store
+.AppleDouble
+.LSOverride
+._*

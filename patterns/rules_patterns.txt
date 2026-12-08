@@ -1,0 +1,10 @@
+so basically rules here
+
+_sc -- simle but check
+_c -- checkkkk!
+no -- nice one;
+nno -- nice nice one
+_e -- easy one;
+some programs might have _b_ -- before solution; _bc_ -- before and compare with final.
+while _f_ -- after solution; _fc_ after and compare with before.
+ebc -- easy but check, cuz the logic didn't hit the first time

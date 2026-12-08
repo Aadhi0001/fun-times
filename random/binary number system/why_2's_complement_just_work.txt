@@ -1,0 +1,21 @@
+Instead of simply using the Most Significant Bit (MSB) as a sign flag (Sign-Magnitude),
+
+computers use Two's Complement so basic binary addition and subtraction work with a
+
+single hardware circuit. With Sign-Magnitude, adding a positive and negative number
+
+gives the wrong result (+3 [0011] + -3 [1011] = 1110 [-6] instead of 0), forcing the
+
+CPU to use separate logic just to compare signs and subtract magnitudes, while also
+
+wasting a bit pattern on a duplicate "negative zero" (1000...0). Two's Complement
+
+solves both by representing negative numbers as inverted bits plus 1 (-3 becomes 1101):
+
+the CPU's standard binary adder now computes 3 + (-3) (0011 + 1101 = 1 0000, discarding
+
+the carry bit to leave 0000) and 5 + (-3) (0101 + 1101 = 1 0010 = 2) automatically with
+
+zero extra hardware, eliminates -0, and frees that extra pattern for one more negative
+
+value (-2^31).
