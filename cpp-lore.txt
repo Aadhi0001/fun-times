@@ -1,0 +1,6 @@
+--> Hey, do u know that with, .size(), you use it both for vectors and strings, bcz both are objects(even string is an object in c++ not like a pointer in c)
+    so whatever are objects u can use these, and .size() works on O(1) TC, cuz for this vector and string there are two pointers finish nd end pointers, and just the
+    substraction of those pointers gives .size(), so 
+    ".size() has O(1) Time Complexity!"
+
+--> hey, in c++ stringss if the size of string is n, and u can access string[n], as it just shows \0 thats it, u won't get seg fault like in c in c++ strings
