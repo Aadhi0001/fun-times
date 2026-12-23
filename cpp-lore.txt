@@ -4,3 +4,6 @@
     ".size() has O(1) Time Complexity!"
 
 --> hey, in c++ stringss if the size of string is n, and u can access string[n], as it just shows \0 thats it, u won't get seg fault like in c in c++ strings
+
+--> so in maps and unordered maps also u can use these object based functions like .size() and stuff cuz both map and unordered_map are objects
+--> Always iterate maps with: for (auto it : mpp), cuz its not an array, it has key and values, Because a map isn't a contiguous array indexed by 0, 1, 2, ...—it's a collection of key–value pairs where the keys can be anything (like 100, 5000, or -3)
