@@ -24,6 +24,6 @@ void ps(vector<int>& arr, vector<int>& ans, int i)
 int main(){
     vector <int> arr = {1,2,3}; vector<int> ans; int i = 0;
 
-    ps(arr, ans, 0);
+    ps(arr, ans, 0); //notice that it prints in the same order as of recursion tree, make ur intuiting storng, always taking it first popping it back then printing that, going on same cycle
 
 }
